@@ -1,0 +1,53 @@
+{
+  "features": [
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "target": "label",
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "best_model": "XGBoost",
+  "test_size": 0.2,
+  "random_state": 42,
+  "results": [
+    {
+      "model": "SVM",
+      "accuracy": 90.6818,
+      "precision": 91.2452,
+      "recall": 90.6818,
+      "f1_score": 90.4459
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 94.7727,
+      "precision": 94.8894,
+      "recall": 94.7727,
+      "f1_score": 94.7373
+    }
+  ],
+  "dataset_rows": 2200
+}
